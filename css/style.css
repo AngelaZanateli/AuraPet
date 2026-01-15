@@ -1,0 +1,473 @@
+/* VARIÁVEIS E CORES */
+:root {
+    --primary: #f36c21;
+    --text: #333;
+    --light: #fdfdfd;
+    --white: #ffffff;
+    --whatsapp: #25D366;
+}
+
+/* RESET CRUCIAL */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text);
+    line-height: 1.6; 
+    scroll-behavior: smooth;
+}
+
+.container { 
+    width: 100%;
+    max-width: 1100px; 
+    margin: auto; 
+    padding: 0 20px;
+}
+
+.section { 
+    padding: 60px 0; 
+    width: 100%; 
+}
+
+.bg-light { 
+    background: var(--light); 
+}
+
+.center { 
+    text-align: center; 
+    margin-bottom: 30px; 
+}
+
+/* HEADER E NAVEGAÇÃO */
+header { 
+    width: 100%;
+    background: var(--white); 
+    border-bottom: 1px solid #eee; 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000;
+}
+
+nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    height: 70px; 
+}
+
+.logo img { 
+    height: 50px;
+    width: auto; 
+}
+
+.nav-links { 
+    display: flex; 
+    list-style: none; 
+    gap: 20px; 
+}
+
+.nav-links a { 
+    text-decoration: none; 
+    color: var(--text); 
+    font-weight: 700; 
+    font-size: 13px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+/* HAMBURGER MENU */
+.menu-toggle { 
+    display: none; 
+    flex-direction: column; 
+    gap: 5px; 
+    cursor: pointer; 
+}
+
+.bar { 
+    width: 25px; 
+    height: 3px; 
+    background: #333; 
+    transition: 0.3s;
+}
+
+/* HERO SLIDER (ESTRUTURA) */
+.hero-slider { 
+    width: 100%; 
+    background: #000; 
+}
+
+.slider-container { 
+    position: relative; 
+    width: 100%; 
+    height: 550px; /* Altura ideal para desktop */
+    overflow: hidden; 
+}
+
+.slides { 
+    display: flex; 
+    height: 100%; 
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); 
+}
+
+/* SLIDE INDIVIDUAL */
+.slide { 
+    min-width: 100%; 
+    height: 100%; 
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.slide img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; /* PREENCHE TUDO */
+    object-position: center;
+}
+
+/* Camada escura para facilitar leitura do texto sobre a foto */
+.slide::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(124, 123, 123, 0.3);
+}
+
+/* CONTEÚDO DENTRO DO SLIDE */
+.slide-content {
+    position: absolute;
+    top: 50%;           /* Move para o meio vertical */
+    left: 50%;          /* Move para o meio horizontal */
+    transform: translate(-50%, -50%); /* Ajuste preciso do eixo para o centro */
+    z-index: 10;
+    color: var(--white);
+    width: 90%;         /* Garante que não bata nas bordas em telas menores */
+    max-width: 800px;   /* Limita a largura em telas grandes */
+    text-align: center; /* Centraliza o texto e o botão internamente */
+    text-shadow: 2px 2px 15px rgba(0,0,0,0.6);
+}
+
+.slide-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.slide-content p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+/* Ajuste no botão para garantir que ele se comporte bem no centro */
+.btn-slider {
+    background: var(--whatsapp);
+    color: white;
+    padding: 18px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-flex; /* Mantém o ícone e texto alinhados */
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.btn-slider:hover {
+    background: #128C7E;
+    transform: scale(1.05);
+}
+
+/* SETAS DO SLIDER */
+.slider-arrow { 
+    position: absolute; 
+    top: 50%; 
+    transform: translateY(-50%); 
+    background: rgba(255,255,255,0.2); 
+    color: white;
+    border: none; 
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; 
+    z-index: 20; 
+    cursor: pointer; 
+    transition: 0.3s;
+}
+
+.slider-arrow:hover 
+{ 
+    background: var(--primary); 
+}
+
+.prev { 
+    left: 20px; 
+}
+
+.next { 
+    right: 20px; 
+}
+
+/* LAYOUT SOBRE E GRIDS */
+.about-wrapper { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 40px; 
+    align-items: center; 
+}
+
+.about-text, .about-image { flex: 1; min-width: 300px; }
+
+.tag {
+    background: var(--primary);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.img-rounded { 
+    width: 100%; 
+    border-radius: 20px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.grid-encontra { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); 
+    gap: 20px; 
+}
+
+.item-encontra { 
+    background: var(--white); 
+    padding: 30px; 
+    border-radius: 15px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center; 
+    transition: 0.3s;
+}
+
+.item-encontra:hover { transform: translateY(-5px); }
+.item-encontra .icon { font-size: 40px; display: block; margin-bottom: 10px; }
+
+/* PLANOS / PACOTES */
+.package-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px; 
+}
+
+.package-card { 
+    background: var(--white); 
+    padding: 40px; 
+    border-radius: 20px; 
+    border: 1px solid #eee; 
+    text-align: center;
+    transition: 0.3s;
+}
+
+.package-card:hover { transform: scale(1.03); box-shadow: 0 15px 40px rgba(0,0,0,0.1); }
+.featured { border: 2px solid var(--primary); position: relative; }
+
+.best-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.feat-list { 
+    list-style: none; 
+    margin-top: 20px; 
+    text-align: left; 
+}
+
+.feat-list li { 
+    padding: 10px 0; 
+    border-bottom: 1px solid #f9f9f9; 
+    font-size: 14px; 
+}
+
+.feat-list li::before { 
+    content: "✓"; 
+    color: #25D366; 
+    margin-right: 10px; 
+    font-weight: bold; 
+}
+
+.feat-list li.off { 
+    color: #ccc; 
+    text-decoration: line-through; 
+}
+
+.feat-list li.off::before { 
+    content: "✕"; 
+    color: #ccc; 
+}
+
+/* CONTATO */
+.contact-wrapper { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 50px; 
+    margin-top: 40px; 
+}
+
+.contact-form, .contact-info { 
+    flex: 1; 
+    min-width: 300px; 
+}
+
+.form-group { 
+    margin-bottom: 20px; 
+}
+
+.form-group input, .form-group textarea {
+    width: 100%; 
+    padding: 15px;
+     border: 1px solid #ddd; 
+     border-radius: 10px;
+    font-family: inherit; 
+    outline: none; 
+    transition: 0.3s;
+}
+
+.form-group input:focus, .form-group textarea:focus { 
+    border-color: var(--primary); 
+}
+
+.btn-submit {
+    background: var(--primary); 
+    color: white; 
+    border: none;
+    padding: 15px 40px; 
+    border-radius: 30px; 
+    font-weight: bold;
+    cursor: pointer; 
+    text-transform: uppercase; 
+    width: 100%; 
+    transition: 0.3s;
+}
+
+.info-item { 
+    display: flex; 
+    gap: 20px; 
+    margin-bottom: 30px; 
+}
+
+.info-item i { 
+    font-size: 24px; 
+    color: var(--primary); 
+}
+
+.cta-whatsapp { 
+    color: var(--whatsapp); 
+    font-weight: bold; 
+    text-decoration: none; 
+}
+
+/* FOOTER */
+footer { 
+    background: #111; 
+    color: #fff; 
+    padding: 60px 0 30px; 
+}
+
+.footer-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 40px; 
+}
+
+.footer-box h4 { 
+    color: var(--primary); 
+    margin-bottom: 20px; 
+    text-transform: uppercase; 
+}
+
+.footer-box p { 
+    color: #aaa; 
+    font-size: 14px; 
+    margin-bottom: 10px; 
+}
+
+.social-link { 
+    color: #fff; 
+    text-decoration: none; 
+    display: block; 
+    margin-top: 15px; 
+    transition: 0.3s; 
+}
+
+.social-link:hover { 
+    color: var(--primary); 
+}
+
+.insta{
+    color: #dd3568;
+}
+
+.wats{
+    color: var(--whatsapp);
+}
+
+/* RESPONSIVIDADE (MOBILE) */
+@media (max-width: 768px) {
+    .menu-toggle { display: flex; }
+    
+    .nav-links {
+        position: fixed;
+        right: -100%;
+        top: 70px;
+        flex-direction: column;
+        background: var(--white);
+        width: 100%;
+        height: calc(100vh - 70px);
+        padding: 40px;
+        text-align: center;
+        transition: 0.4s;
+        box-shadow: -5px 10px 15px rgba(0,0,0,0.1);
+    }
+    
+    .nav-links.active { right: 0; }
+    
+    .slider-container { height: 400px; }
+    
+    .slide-content h1 {
+        font-size: 2.2rem;
+    }
+    .slide-content p {
+        font-size: 1.1rem;
+    }
+    .btn-slider {
+        padding: 14px 25px;
+        font-size: 16px;
+    }
+
+    .about-wrapper { flex-direction: column; }
+    
+    /* Animação do Hamburger */
+    .menu-toggle.active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .menu-toggle.active .bar:nth-child(2) { opacity: 0; }
+    .menu-toggle.active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+}

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura Pet | Estética Animal & Bem-estar</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="imagens/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <img src="imagens/logo.png" alt="Aura Pet">
+            </div>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">A Empresa</a></li>
+                <li><a href="#encontra">O que oferecemos</a></li>
+                <li><a href="#pacotes">Planos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-slider">
+            <div class="slider-container">
+                <div class="slides">
+                    <div class="slide active">
+                    <img src="imagens/dogDeOculos.jpg">
+                    <div class="slide-content">
+                    <h1>Aura Pet</h1>
+                    <p>Estética Animal & Bem-estar com o carinho que seu pet merece.</p>
+                    <a href="https://wa.me/5511992372503" target="_blank" class="btn-slider">
+                    <i class="fab fa-whatsapp"></i> Agendar Agora
+                    </a>
+                </div>
+            </div>
+                    <div class="slide"><img src="imagens/banhoDog.jpg"></div>
+                    <div class="slide"><img src="imagens/cromo.jpg"></div>
+                </div>
+                <button class="slider-arrow prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="slider-arrow next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+        </section>
+
+        <section id="sobre" class="section">
+            <div class="container about-wrapper">
+                <div class="about-text">
+                    <span class="tag">Quem Somos</span>
+                    <h2>Excelência com Juliana Alves Lima</h2>
+                    <p>A <strong>Aura Pet</strong> nasceu para elevar o padrão da estética animal. Unimos o cuidado técnico à terapia, proporcionando um ambiente seguro e amado.</p>
+                </div>
+                <div class="about-image">
+                    <img src="imagens/equipe.jpg" alt="Equipe Aura Pet" class="img-rounded">
+                </div>
+            </div>
+        </section>
+
+        <section id="encontra" class="section bg-light">
+            <div class="container">
+                <h2 class="center">Aqui você encontra:</h2>
+                <div class="grid-encontra">
+                    <div class="item-encontra"><span class="icon">🚿</span><p>Banho e Tosa</p></div>
+                    <div class="item-encontra"><span class="icon">🧴</span><p>Higiene</p></div>
+                    <div class="item-encontra"><span class="icon">🎾</span><p>Brinquedos</p></div>
+                    <div class="item-encontra"><span class="icon">👕</span><p>Roupas</p></div>
+                    <div class="item-encontra"><span class="icon">💊</span><p>Remédios</p></div>
+                    <div class="item-encontra"><span class="icon">🦴</span><p>Rações</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="produtos" class="section">
+            <div class="container text-center-box">
+                <span class="tag">Qualidade Premium</span>
+                
+                <h2>Diferencial Aura Pet</h2>
+                <h2>
+                 Qualidade Premium: Saúde e Estética   
+                </h2>
+                <p>
+                   Na Aura Pet, o banho não é apenas estética, é um tratamento de saúde. Nosso protocolo exclusivo garante resultados superiores:  
+                </p>
+                <p>
+                    <strong>Lavagem Tripla Profissional</strong>
+                Realizamos a limpeza em três etapas para garantir a remoção total de resíduos, seguida de um condicionamento que resgata a maciez natural da pelagem.
+                </p>
+                <p>
+                     <strong>Higiene com Toalhas Descartáveis</strong>
+                Eliminamos qualquer risco de contaminação cruzada. Utilizamos toalhas descartáveis biodegradáveis, garantindo que o seu pet seja seco com um material 100% virgem e higienizado.
+                </p>
+                <p>
+                    <strong>Cromoterapia Relaxante</strong>
+                Utilizamos a ciência das cores para equilibrar o sistema nervoso do animal. O azul acalma a musculatura, enquanto o lilás elimina impurezas e traz tranquilidade ao sistema respiratório.
+                </p>
+                <p>
+                    <strong>Dermocosméticos de Alta Performance</strong>
+                Trabalhamos apenas com produtos de pH balanceado. Caso o tutor possua um shampoo medicatoso específico, nós o etiquetamos e armazenamos com exclusividade para o seu pet.
+                </p>
+                
+            </div>
+        </section>
+
+        <section id="pacotes" class="section bg-light">
+            <div class="container">
+                <h2 class="center">Planos Mensais</h2>
+                <div class="package-grid">
+                    <div class="package-card">
+                        <h3>AURA BRONZE</h3>
+                        <ul class="feat-list">
+                            <li>4 Banhos Mensais</li>
+                            <li>Cromoterapia</li>
+                            <li>Aura Viagem (até 3km)</li>
+                            <li class="off">Tosa Higiênica</li>
+                        </ul>
+                    </div>
+                    <div class="package-card featured">
+                        <div class="best-badge">MAIS PROCURADO</div>
+                        <h3>AURA PRATA</h3>
+                        <ul class="feat-list">
+                            <li>4 Banhos Mensais</li>
+                            <li>Cromoterapia</li>
+                            <li>1 Tosa Higiênica</li>
+                            <li>Aura Viagem (até 3km)</li>
+                        </ul>
+                    </div>
+                    <div class="package-card">
+                        <h3>AURA OURO</h3>
+                        <ul class="feat-list">
+                            <li>4 Banhos Mensais</li>
+                            <li>Cromoterapia</li>
+                            <li>1 Tosa Higiênica</li>
+                            <li>1 Tosa Completa</li>
+                            <li>Hidratação Premium</li>
+                            <li>Aura Viagem (até 3km)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="contato" class="section">
+        <div class="container">
+            <h2 class="center">Fale Conosco</h2>
+            <div class="contact-wrapper">
+                
+                <div class="contact-form">
+                    <form action="#">
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Seu E-mail" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nome do seu Pet">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Como podemos ajudar?" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário de Atendimento</h4>
+                            <p>terça a Sexta: 09h às 19h</p>
+                            <p>Sábado: 09h às 18h</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>Estrada Nossa Senhora da Fonte, 1952</p>
+                            <p>Jardim São Carlos - SP</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>Agendamento Rápido</h4>
+                            <p>Envie uma mensagem para nosso WhatsApp para marcar um horário.</p>
+                            <a href="https://wa.me/5511992372503" target="_blank" class="cta-whatsapp">Chamar agora</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-box">
+                <h4>Aura Pet</h4>
+                <p>Juliana Alves Lima<br>CNPJ: 42.856.115/0002-44</p>
+                
+                <a href="https://instagram.com/AURAPET" class="social-link insta" target="_blank">
+                    <i class="fab fa-instagram"></i> @AURAPET
+                </a> 
+                <a href="https://wa.me/5511992372503" class="social-link wats" target="_blank">
+                    <i class="fab fa-whatsapp"></i> +55 (11) 99237-2503
+                </a>
+            </div>
+            <div class="footer-box">
+                <h4>Morada</h4>
+                <p>Estrada Nossa Senhora da Fonte, 1952<br>Jardim São Carlos - SP</p>
+            </div>
+            <div class="footer-box">
+                <h4>Pagamento</h4>
+                <p>💳 Visa, Elo, Hipercard, Amex</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/script.js"></script>
+</body>
+</html>
